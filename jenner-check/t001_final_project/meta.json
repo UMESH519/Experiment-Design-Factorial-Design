@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_final_project",
+  "source_file": "Final_Project.sas",
+  "source_blob_sha": "8fdb2e15f2dd30239d14cacbc29b516e1b8e2379",
+  "source_commit": "688581f98163df18135c22915327bd41662bdecc",
+  "notes": "2^3 factorial hand-eye coordination analysis (UNIVARIATE, SGPLOT boxplots, three PROC GLM models, residual diagnostics); script.sas is byte-identical to the upstream file, its inline datalines are the data."
+}

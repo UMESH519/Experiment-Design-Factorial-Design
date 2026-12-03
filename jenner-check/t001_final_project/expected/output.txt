@@ -1,0 +1,611 @@
+                                                   The Jenner System              03:27 Thursday, December 3, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  circle
+
+                                                        Moments
+
+                            N                          16    Sum Weights                 16
+                            Mean                        0    Sum Observations             0
+                            Std Deviation      1.03279556    Variance            1.06666667
+                            Skewness                    0    Kurtosis            -2.3076923
+                            Uncorrected SS             16    Corrected SS                16
+                            Coeff Variation             .    Std Error Mean      0.25819889
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      0.00000     Std Deviation            1.03280
+                                 Median    0.00000     Variance                 1.06667
+                                 Mode     -1.00000     Range                    2.00000
+                                                       Interquartile Range      2.00000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 8.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         0    Pr > |t|    1.0000
+                                    Sign           M         0    Pr >= |M|   1.0000
+                                    Signed Rank    S         0    Pr >= |S|   1.0000
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             1
+                                                50% Median         0
+                                                25% Q1            -1
+                                                10%               -1
+                                                5%                -1
+                                                1%                -1
+                                                0% Min            -1
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               -1        14         1         8
+                                               -1        11         1        12
+                                               -1        10         1        13
+                                               -1         9         1        15
+                                               -1         6         1        16
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  distance
+
+                                                        Moments
+
+                            N                          16    Sum Weights                 16
+                            Mean                        0    Sum Observations             0
+                            Std Deviation      1.03279556    Variance            1.06666667
+                            Skewness                    0    Kurtosis            -2.3076923
+                            Uncorrected SS             16    Corrected SS                16
+                            Coeff Variation             .    Std Error Mean      0.25819889
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      0.00000     Std Deviation            1.03280
+                                 Median    0.00000     Variance                 1.06667
+                                 Mode     -1.00000     Range                    2.00000
+                                                       Interquartile Range      2.00000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 8.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         0    Pr > |t|    1.0000
+                                    Sign           M         0    Pr >= |M|   1.0000
+                                    Signed Rank    S         0    Pr >= |S|   1.0000
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             1
+                                                50% Median         0
+                                                25% Q1            -1
+                                                10%               -1
+                                                5%                -1
+                                                1%                -1
+                                                0% Min            -1
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               -1        16         1         7
+                                               -1        15         1        10
+                                               -1        14         1        11
+                                               -1         9         1        12
+                                               -1         8         1        13
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  hand
+
+                                                        Moments
+
+                            N                          16    Sum Weights                 16
+                            Mean                        0    Sum Observations             0
+                            Std Deviation      1.03279556    Variance            1.06666667
+                            Skewness                    0    Kurtosis            -2.3076923
+                            Uncorrected SS             16    Corrected SS                16
+                            Coeff Variation             .    Std Error Mean      0.25819889
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      0.00000     Std Deviation            1.03280
+                                 Median    0.00000     Variance                 1.06667
+                                 Mode     -1.00000     Range                    2.00000
+                                                       Interquartile Range      2.00000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 8.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         0    Pr > |t|    1.0000
+                                    Sign           M         0    Pr >= |M|   1.0000
+                                    Signed Rank    S         0    Pr >= |S|   1.0000
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             1
+                                                50% Median         0
+                                                25% Q1            -1
+                                                10%               -1
+                                                5%                -1
+                                                1%                -1
+                                                0% Min            -1
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               -1        16         1         8
+                                               -1        14         1         9
+                                               -1        12         1        10
+                                               -1        11         1        13
+                                               -1         7         1        15
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  cycles
+
+                                                        Moments
+
+                            N                          16    Sum Weights                 16
+                            Mean                  17.6875    Sum Observations           283
+                            Std Deviation      3.23972735    Variance            10.4958333
+                            Skewness           -0.0020481    Kurtosis            -1.0231416
+                            Uncorrected SS           5163    Corrected SS          157.4375
+                            Coeff Variation    18.3164797    Std Error Mean      0.80993184
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     17.68750     Std Deviation            3.23973
+                                 Median   17.50000     Variance                10.49583
+                                 Mode     14.00000     Range                   11.00000
+                                                       Interquartile Range      5.50000
+
+     Note: The mode displayed is the smallest of 6 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  21.83826    Pr > |t|    <.0001
+                                    Sign           M         8    Pr >= |M|   <.0001
+                                    Signed Rank    S        68    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        23.0
+                                                99%             23.0
+                                                95%             23.0
+                                                90%             22.0
+                                                75% Q3          20.5
+                                                50% Median      17.5
+                                                25% Q1          15.0
+                                                10%             14.0
+                                                5%              12.0
+                                                1%              12.0
+                                                0% Min          12.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               12         5        20         4
+                                               14        11        21        13
+                                               14         3        21        16
+                                               15        10        22         8
+                                               15         2        23        15
+
+                                             Number of cycles vs. Hand Type       03:27 Thursday, December 3, 2026     2
+
+                                                   The GLM Procedure
+                                                Class Level Information             
+
+                                   Class       Levels  Values                       
+                                   --------  --------  -----------------------------
+                                   circle           2  -1 1                         
+                                   distance         2  -1 1                         
+                                   hand             2  -1 1                         
+                                   cycles          10  12 14 15 16 17 18 20 21 22 23
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+                                                   The GLM Procedure
+                                               Dependent Variable: cycles                        
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   7     149.9375000   21.4196429     22.85    0.0001
+                       Error                   8       7.5000000    0.9375000                    
+                       Corrected Total        15     157.4375000                                 
+
+                                       R-Square  Coeff Var  Root MSE  cycles Mean
+                                       --------  ---------  --------  -----------
+                                       0.952362   5.474181  0.968246     17.68750
+
+                      Source                      DF    Type I SS  Mean Square   F Value    Pr > F
+                      --------------------  --------  -----------  -----------  --------  --------
+                      circle                       1  105.0625000  105.0625000    112.07    <.0001
+                      distance                     1   27.5625000   27.5625000     29.40    0.0006
+                      circle*distance              1    0.0625000    0.0625000      0.07    0.8028
+                      hand                         1    1.5625000    1.5625000      1.67    0.2328
+                      circle*hand                  1   14.0625000   14.0625000     15.00    0.0047
+                      distance*hand                1    1.5625000    1.5625000      1.67    0.2328
+                      circle*distance*hand         1    0.0625000    0.0625000      0.07    0.8028
+
+                      Source                      DF  Type III SS  Mean Square   F Value    Pr > F
+                      --------------------  --------  -----------  -----------  --------  --------
+                      circle                       1  105.0625000  105.0625000    112.07    <.0001
+                      distance                     1   27.5625000   27.5625000     29.40    0.0006
+                      circle*distance              1    0.0625000    0.0625000      0.07    0.8028
+                      hand                         1    1.5625000    1.5625000      1.67    0.2328
+                      circle*hand                  1   14.0625000   14.0625000     15.00    0.0047
+                      distance*hand                1    1.5625000    1.5625000      1.67    0.2328
+                      circle*distance*hand         1    0.0625000    0.0625000      0.07    0.8028
+
+                                                   Estimate Results                    
+
+                                Parameter  Estimate  Standard Error   t Value  Pr > |t|
+                                ---------  --------  --------------  --------  --------
+                                circle      5.12500         0.48412     10.59    <.0001
+                                distance   -2.62500         0.48412     -5.42    0.0006
+                                hand        0.62500         0.48412      1.29    0.2328
+
+                                             Number of cycles vs. Hand Type       03:27 Thursday, December 3, 2026     3
+
+                                                   The GLM Procedure
+                                                Class Level Information             
+
+                                   Class       Levels  Values                       
+                                   --------  --------  -----------------------------
+                                   circle           2  -1 1                         
+                                   distance         2  -1 1                         
+                                   hand             2  -1 1                         
+                                   cycles          10  12 14 15 16 17 18 20 21 22 23
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+                                                   The GLM Procedure
+                                               Dependent Variable: cycles                        
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   6     149.8750000   24.9791667     29.73    <.0001
+                       Error                   9       7.5625000    0.8402778                    
+                       Corrected Total        15     157.4375000                                 
+
+                                       R-Square  Coeff Var  Root MSE  cycles Mean
+                                       --------  ---------  --------  -----------
+                                       0.951965   5.182568  0.916667     17.68750
+
+                        Source                 DF    Type I SS  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        circle                  1  105.0625000  105.0625000    125.03    <.0001
+                        distance                1   27.5625000   27.5625000     32.80    0.0003
+                        hand                    1    1.5625000    1.5625000      1.86    0.2058
+                        circle*distance         1    0.0625000    0.0625000      0.07    0.7912
+                        circle*hand             1   14.0625000   14.0625000     16.74    0.0027
+                        distance*hand           1    1.5625000    1.5625000      1.86    0.2058
+
+                        Source                 DF  Type III SS  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        circle                  1  105.0625000  105.0625000    125.03    <.0001
+                        distance                1   27.5625000   27.5625000     32.80    0.0003
+                        hand                    1    1.5625000    1.5625000      1.86    0.2058
+                        circle*distance         1    0.0625000    0.0625000      0.07    0.7912
+                        circle*hand             1   14.0625000   14.0625000     16.74    0.0027
+                        distance*hand           1    1.5625000    1.5625000      1.86    0.2058
+
+                                             Number of cycles vs. Hand Type       03:27 Thursday, December 3, 2026     4
+
+                                                   The GLM Procedure
+                                                Class Level Information             
+
+                                   Class       Levels  Values                       
+                                   --------  --------  -----------------------------
+                                   circle           2  -1 1                         
+                                   distance         2  -1 1                         
+                                   hand             2  -1 1                         
+                                   cycles          10  12 14 15 16 17 18 20 21 22 23
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+                                                   The GLM Procedure
+                                               Dependent Variable: cycles                        
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   4     148.2500000   37.0625000     44.37    <.0001
+                       Error                  11       9.1875000    0.8352273                    
+                       Corrected Total        15     157.4375000                                 
+
+                                       R-Square  Coeff Var  Root MSE  cycles Mean
+                                       --------  ---------  --------  -----------
+                                       0.941644   5.166969  0.913908     17.68750
+
+                          Source             DF    Type I SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          circle              1  105.0625000  105.0625000    125.79    <.0001
+                          distance            1   27.5625000   27.5625000     33.00    0.0001
+                          hand                1    1.5625000    1.5625000      1.87    0.1987
+                          circle*hand         1   14.0625000   14.0625000     16.84    0.0017
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          circle              1  105.0625000  105.0625000    125.79    <.0001
+                          distance            1   27.5625000   27.5625000     33.00    0.0001
+                          hand                1    1.5625000    1.5625000      1.87    0.1987
+                          circle*hand         1   14.0625000   14.0625000     16.84    0.0017
+
+                                                  Parameter Estimates                                           
+
+        Parameter               Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits             
+        -----------------  -------------  --------------  --------  --------  ---------------------  -----------
+        Intercept          20.18750000 B      0.51088993     39.51    <.0001            19.06303884  21.31196116
+        circle -1          -7.00000000 B      0.64623033    -10.83    <.0001            -8.42234336  -5.57765664
+        circle 1            0.00000000 B               .         .         .                                    
+        distance -1         2.62500000 B      0.45695385      5.74    0.0001             1.61925136   3.63074864
+        distance 1          0.00000000 B               .         .         .                                    
+        hand -1            -2.50000000 B      0.64623033     -3.87    0.0026            -3.92234336  -1.07765664
+        hand 1              0.00000000 B               .         .         .                                    
+        circle*hand -1 -1   3.75000000 B      0.91390769      4.10    0.0017             1.73850273   5.76149727
+        circle*hand -1 1    0.00000000 B               .         .         .                                    
+        circle*hand 1 -1    0.00000000 B               .         .         .                                    
+        circle*hand 1 1     0.00000000 B               .         .         .                                    
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+                                                    Estimate Results                                    
+
+                Parameter  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits          
+                ---------  --------  --------------  --------  --------  ---------------------  --------
+                circle      5.12500         0.45695     11.22    <.0001                4.11925   6.13075
+                distance   -2.62500         0.45695     -5.74    0.0001               -3.63075  -1.61925
+                hand        0.62500         0.45695      1.37    0.1987               -0.38075   1.63075
+
+                                             Means for Effect: circle*hand     
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         -1*-1     15.75000   2.06155         4
+                                         -1*1      14.50000   1.73205         4
+                                         1*-1      19.00000   1.82574         4
+                                         1*1       21.50000   1.29099         4
+
+                                                  Least Squares Means                     
+                                      Adjustment for Multiple Comparisons: Tukey          
+
+                                                     cycles   Standard              LSMEAN
+                             circle    hand          LSMEAN      Error  Pr > |t|    Number
+                             --------  --------  ----------  ---------  --------  --------
+                             -1        -1        15.7500000  0.4569538    <.0001         1
+                             -1        1         14.5000000  0.4569538    <.0001         2
+                             1         -1        19.0000000  0.4569538    <.0001         3
+                             1         1         21.5000000  0.4569538    <.0001         4
+
+                                      Least Squares Means for effect circle*hand      
+                                       t for H0: LSMean(i)=LSMean(j) / Pr > |t|       
+                                                     
+                                              Dependent Variable: cycles              
+
+                                 i/j               1          2          3           4
+                                 --------  ---------  ---------  ---------  ----------
+                                 1                     1.934295  -5.029167   -8.897756
+                                                         0.2694     0.0019      <.0001
+                                 2         -1.934295             -6.963461  -10.832051
+                                              0.2694                0.0001      <.0001
+                                 3          5.029167   6.963461              -3.868590
+                                              0.0019     0.0001                 0.0119
+                                 4          8.897756  10.832051   3.868590            
+                                              <.0001     <.0001     0.0119            
+
+                                                   The Jenner System              03:27 Thursday, December 3, 2026     5
+
+PROC GPLOT Output
+Data: WORK.OUTDAT
+
+Variables: circle, distance, hand, cycles, yhat, resid
+
+    circle    distance        hand      cycles        yhat       resid
+----------  ----------  ----------  ----------  ----------  ----------
+         1          -1          -1          20     20.3125     -0.3125
+        -1          -1           1          15     15.8125     -0.8125
+        -1           1          -1          14     14.4375     -0.4375
+         1           1           1          20     20.1875     -0.1875
+        -1           1           1          12     13.1875     -1.1875
+        -1          -1          -1          17     17.0625     -0.0625
+         1           1          -1          18     17.6875      0.3125
+         1          -1           1          22     22.8125     -0.8125
+        -1          -1           1          16     15.8125      0.1875
+        -1           1           1          15     13.1875      1.8125
+        -1           1          -1          14     14.4375     -0.4375
+         1           1          -1          17     17.6875     -0.6875
+         1           1           1          21     20.1875      0.8125
+        -1          -1          -1          18     17.0625      0.9375
+         1          -1           1          23     22.8125      0.1875
+         1          -1          -1          21     20.3125      0.6875
+
+circle: N=16, Min=-1, Max=1, Mean=0.0000, Sum=0
+distance: N=16, Min=-1, Max=1, Mean=0.0000, Sum=0
+hand: N=16, Min=-1, Max=1, Mean=0.0000, Sum=0
+cycles: N=16, Min=12, Max=23, Mean=17.6875, Sum=283
+yhat: N=16, Min=13.1875, Max=22.8125, Mean=17.6875, Sum=283
+resid: N=16, Min=-1.1875, Max=1.8125, Mean=0.0000, Sum=0
+                                                   The Jenner System              03:27 Thursday, December 3, 2026     6
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  resid
+
+                                                        Moments
+
+                            N                          16    Sum Weights                 16
+                            Mean                        0    Sum Observations             0
+                            Std Deviation      0.78262379    Variance                0.6125
+                            Skewness           0.70034282    Kurtosis            0.38207523
+                            Uncorrected SS         9.1875    Corrected SS            9.1875
+                            Coeff Variation             .    Std Error Mean      0.19565595
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      0.00000     Std Deviation            0.78262
+                                 Median   -0.12500     Variance                 0.61250
+                                 Mode     -0.81250     Range                    3.00000
+                                                       Interquartile Range      1.06250
+
+     Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         0    Pr > |t|    1.0000
+                                    Sign           M        -1    Pr >= |M|   0.8036
+                                    Signed Rank    S        -5    Pr >= |S|   0.8126
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.961516    Pr < W       0.6894
+                              Kolmogorov-Smirnov    D     0.094837    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.034864    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.244999    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      1.8125
+                                                99%           1.8125
+                                                95%           1.8125
+                                                90%           0.9375
+                                                75% Q3        0.5000
+                                                50% Median   -0.1250
+                                                25% Q1       -0.5625
+                                                10%          -0.8125
+                                                5%           -1.1875
+                                                1%           -1.1875
+                                                0% Min       -1.1875
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                          -1.1875         5    0.3125         7
+                                          -0.8125         8    0.6875        16
+                                          -0.8125         2    0.8125        13
+                                          -0.6875        12    0.9375        14
+                                          -0.4375        11    1.8125        10
+
+                                                   The Jenner System              03:27 Thursday, December 3, 2026     7
+
+                       Obs    circle    distance    hand    cycles      yhat      resid     order
+
+                         1       1         -1        -1       20      20.3125    -0.3125       1
+                         2      -1         -1         1       15      15.8125    -0.8125       2
+                         3      -1          1        -1       14      14.4375    -0.4375       3
+                         4       1          1         1       20      20.1875    -0.1875       4
+                         5      -1          1         1       12      13.1875    -1.1875       5
+                         6      -1         -1        -1       17      17.0625    -0.0625       6
+                         7       1          1        -1       18      17.6875     0.3125       7
+                         8       1         -1         1       22      22.8125    -0.8125       8
+                         9      -1         -1         1       16      15.8125     0.1875       9
+                        10      -1          1         1       15      13.1875     1.8125      10
+                        11      -1          1        -1       14      14.4375    -0.4375      11
+                        12       1          1        -1       17      17.6875    -0.6875      12
+                        13       1          1         1       21      20.1875     0.8125      13
+                        14      -1         -1        -1       18      17.0625     0.9375      14
+                        15       1         -1         1       23      22.8125     0.1875      15
+                        16       1         -1        -1       21      20.3125     0.6875      16
+
+                                                   The Jenner System              03:27 Thursday, December 3, 2026     8
+                                             Sequence plot of the residuals
+
+PROC GPLOT Output
+Data: WORK.RESIDS2
+
+Variables: circle, distance, hand, cycles, yhat, resid, order
+
+    circle    distance        hand      cycles        yhat       resid       order
+----------  ----------  ----------  ----------  ----------  ----------  ----------
+         1          -1          -1          20     20.3125     -0.3125           1
+        -1          -1           1          15     15.8125     -0.8125           2
+        -1           1          -1          14     14.4375     -0.4375           3
+         1           1           1          20     20.1875     -0.1875           4
+        -1           1           1          12     13.1875     -1.1875           5
+        -1          -1          -1          17     17.0625     -0.0625           6
+         1           1          -1          18     17.6875      0.3125           7
+         1          -1           1          22     22.8125     -0.8125           8
+        -1          -1           1          16     15.8125      0.1875           9
+        -1           1           1          15     13.1875      1.8125          10
+        -1           1          -1          14     14.4375     -0.4375          11
+         1           1          -1          17     17.6875     -0.6875          12
+         1           1           1          21     20.1875      0.8125          13
+        -1          -1          -1          18     17.0625      0.9375          14
+         1          -1           1          23     22.8125      0.1875          15
+         1          -1          -1          21     20.3125      0.6875          16
+
+circle: N=16, Min=-1, Max=1, Mean=0.0000, Sum=0
+distance: N=16, Min=-1, Max=1, Mean=0.0000, Sum=0
+hand: N=16, Min=-1, Max=1, Mean=0.0000, Sum=0
+cycles: N=16, Min=12, Max=23, Mean=17.6875, Sum=283
+yhat: N=16, Min=13.1875, Max=22.8125, Mean=17.6875, Sum=283
+resid: N=16, Min=-1.1875, Max=1.8125, Mean=0.0000, Sum=0
+order: N=16, Min=1, Max=16, Mean=8.5000, Sum=136
