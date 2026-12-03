@@ -1,0 +1,187 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data handeye;
+5            input circle distance hand cycles;
+6          datalines;
+24         ;
+25         run;
+NOTE: DATA WORK.HANDEYE
+
+NOTE: Processing inline DATALINES (17 lines)
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.HANDEYE has 16 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26
+27         /* ----------------------------------- */
+28         /*  		UNIVARIATE ANALYSIS 	   */
+29         /* ----------------------------------- */
+30         proc univariate data=handeye;
+31            histogram;
+32         run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_histogram_circle.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_distance.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_hand.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_cycles.svg
+33
+34         /* ----------------------------------- */
+35         /*  		BIVARIATE ANALYSIS 	   */
+36         /* ----------------------------------- */
+37
+38         /*Box plot */
+39         PROC SGPLOT  DATA = handeye;
+40            VBOX cycles
+41            / category = circle;
+42            title 'Number of Cycles vs. Circle Size ';
+43         RUN;
+NOTE: PROC SGPLOT data=WORK.HANDEYE
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+44
+45         /*Box plot */
+46         PROC SGPLOT  DATA = handeye;
+47            VBOX cycles
+48            / category = distance;
+49            title 'Number of cycles vs. Distance';
+50         RUN;
+NOTE: PROC SGPLOT data=WORK.HANDEYE
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+51
+52         /*Box plot */
+53         PROC SGPLOT  DATA = handeye;
+54            VBOX cycles
+55            / category = hand;
+56            title 'Number of cycles vs. Hand Type';
+57         RUN;
+NOTE: PROC SGPLOT data=WORK.HANDEYE
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg
+58
+59
+60         /*model 1 with all the interactions*/
+61         proc glm data=handeye;
+62           class circle distance hand cycles;
+63             model cycles = circle|distance|hand;
+64             estimate 'circle' circle -1 1;
+65             estimate 'distance' distance -1 1;
+66             estimate 'hand' hand -1 1;
+67         run;
+68
+69         /*model 2 (removed the 3 way interatcions as not signficant)*/
+70         proc glm data=handeye;
+NOTE: PROC GLM data=WORK.HANDEYE
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+71           class circle distance hand cycles;
+72             model cycles = circle distance hand circle*distance circle*hand distance*hand;
+73         run;
+74
+75         /*model 3 (removed all the 2 way interatcions except circle*hand)*/
+76         proc glm data=handeye;
+NOTE: PROC GLM data=WORK.HANDEYE
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+77           class circle distance hand cycles;
+78             model cycles = circle distance hand circle*hand / SOLUTION ALPHA=.05 CLPARM;
+79             estimate 'circle' circle -1 1;
+80             estimate 'distance' distance -1 1;
+81             estimate 'hand' hand -1 1;
+82         	output out=outdat p=yhat r=resid;
+83
+84         	means circle*hand/tukey alpha=0.05 cldiff;
+85         	lsmeans circle*hand / tdiff pdiff adjust=tukey stderr;
+86         run;
+87
+88         goptions reset=all;
+89
+90         /*Model Diagnostics*/
+91         symbol1 v=dot c=blue h=1.2;
+92         axis1 label=('RESIDUALS');
+93         axis2 label=(angle=90 'FITTED VALUES');
+94         proc gplot;
+NOTE: PROC GLM data=WORK.HANDEYE
+
+NOTE: OUTPUT dataset written to: WORK.OUTDAT
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: GOPTIONS reset to defaults (RESET=ALL).
+95           plot resid*yhat;
+96           title 'Fitted Values against Residuals';
+97         run;
+98
+99         proc univariate data=outdat plot normal;
+NOTE: PROC GPLOT data=WORK.OUTDAT
+
+100          var resid;
+101        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_plots_resid.svg
+102
+103        /* Residual Sequence Plot */
+104        data resids;
+105          set outdat;
+106        run;
+NOTE: DATA WORK.RESIDS
+
+
+NOTE: There were 16 observations read from the data set WORK.OUTDAT.
+NOTE: The data set WORK.RESIDS has 16 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+107
+108        data resids2;
+109          set resids;
+110          order = _n_;
+111        run;
+NOTE: DATA WORK.RESIDS2
+
+
+NOTE: There were 16 observations read from the data set WORK.RESIDS.
+NOTE: The data set WORK.RESIDS2 has 16 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+112
+113        proc print data=resids2;
+114        run;
+NOTE: PROC PRINT data=WORK.RESIDS2
+
+NOTE: PROC PRINT completed: 16 observations printed, 7 variables
+
+NOTE: There were 16 observations read from the data set WORK.RESIDS2.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+115
+116        goptions reset=all;
+NOTE: GOPTIONS reset to defaults (RESET=ALL).
+117        goptions hsize=5;
+NOTE: GOPTIONS HSIZE=5in.
+118        goptions vsize=4;
+NOTE: GOPTIONS VSIZE=4in.
+119        proc gplot data=resids2;
+120          plot resid*order / vaxis=axis1 haxis=axis2 ;
+121          title2 "Sequence plot of the residuals";
+122          axis1 label = (a=90 'Residual');
+123          axis2 label=('Order');
+124          symbol1 v=dot c=blue h=.8;
+125        run;
+126
+127        /* No need for remedies like box-cox as model assumptions are being satisfied*/
+128
+NOTE: PROC GPLOT data=WORK.RESIDS2
+
+NOTE: ODS plot written: ./ods_output/glm_boxplot.svg
+NOTE: ODS plot written: ./ods_output/glm_lsmeans_circle_hand.svg
+NOTE: ODS plot written: ./ods_output/glm_lsmeans_diffplot_circle_hand.svg
+NOTE: ODS plot written: /tmp/work/r_f3746e7765284140a988ecee54ccd08c/work/b75bd3c6-76ed-4c8a-a35a-744de28da38c/grseg/work.gseg.gplot.svg
+NOTE: ODS plot written: ./ods_output/gplot_basic.svg

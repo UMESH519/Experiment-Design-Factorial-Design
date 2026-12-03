@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-12-03T03:30:00Z",
+  "_captured_run_id": "r_f3746e7765284140a988ecee54ccd08c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.HANDEYE has 16 observations and 4 variables.",
+    "NOTE: OUTPUT dataset written to: WORK.OUTDAT",
+    "NOTE: The data set WORK.RESIDS2 has 16 observations and 7 variables."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
